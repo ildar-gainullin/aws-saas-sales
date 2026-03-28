@@ -15,10 +15,6 @@ Projekt analyzuje reálný dataset **Amazon AWS SaaS Sales** (Kaggle) obsahujíc
 **Hlavní obchodní otázka:** Firma roste v tržbách — ale roste i ziskově, nebo jen „kupuje" tržby skrze slevy?
 
 
-## 📊 Dashboard
-
-![Dashboard](images/dashboard_screenshot.png)
-
 ### Interaktivní ukázka (GIF)
 
 ![Dashboard Demo](images/dashboard_demo.gif)
